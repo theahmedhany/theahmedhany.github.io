@@ -78,8 +78,8 @@
     "header_first": "Work",
     "header_second": "Experience",
     "subtitle": "A timeline of my professional growth in software engineering, building scalable mobile applications, delivering production-ready solutions, and creating impactful digital experiences.",
-    "adwar_logistics": {
-      "company_name": "Adwar Logistics",
+    "nexora": {
+      "company_name": "N3XORA",
       "work_position": "Flutter Developer",
       "work_period": "Mar 2026 – Present",
       "work_description": "Developing a cross-platform logistics application focused on driver operations, shipment management, pickups, and deliveries. Implementing barcode scanning, proof of delivery, route tracking, real-time updates, offline support, and scalable logistics workflows."
